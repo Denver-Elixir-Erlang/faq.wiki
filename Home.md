@@ -23,3 +23,9 @@ Here are some more advanced books:
 * [Adopting Elixir](https://pragprog.com/book/tvmelixir/adopting-elixir) - March 2018
 * [Designing for Scalability with Erlang/OTP: Implement Robust, Fault-Tolerant Systems](https://www.amazon.com/Designing-Scalability-Erlang-OTP-Fault-Tolerant/dp/1449320732/) - June 2016
 * [Erlang in Anger](https://www.erlang-in-anger.com/) - *FREE* - 2016
+
+## Podcasts
+* [The Elixir Fountain](http://www.elixirfountain.com/)
+* [Functional Geekery](https://www.functionalgeekery.com/)
+* [Elixir Talk](https://soundcloud.com/elixirtalk)
+* [Mostly Erlang](https://mostlyerlang.wordpress.com/) - Old, but has some useful interviews
