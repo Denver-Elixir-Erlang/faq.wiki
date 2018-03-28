@@ -4,6 +4,7 @@ This wiki will be used to share information about BEAM languages (Erlang and Eli
 ## Books
 Here are some introductory to intermediate books:
 * [Programming Erlang](https://pragprog.com/book/jaerlang2/programming-erlang) - August 2013
+* [Learn you some Erlang for great good](http://learnyousomeerlang.com/) - *FREE* - January 2013
 * [Introducing Erlang: Getting Started in Functional Programming](https://www.amazon.com/_/dp/1491973374) - March 2017
 * [Introducing Elixir: Getting Started in Functional Programming](https://www.amazon.com/Introducing-Elixir-Getting-Functional-Programming/dp/1491956771/) - January 2017
 * [Learn Functional Programming with Elixir](https://pragprog.com/book/cdc-elixir/learn-functional-programming-with-elixir) - February 2018
@@ -21,3 +22,4 @@ Here are some more advanced books:
 * [Metaprogramming Elixir](https://pragprog.com/book/cmelixir/metaprogramming-elixir) - January 2015
 * [Adopting Elixir](https://pragprog.com/book/tvmelixir/adopting-elixir) - March 2018
 * [Designing for Scalability with Erlang/OTP: Implement Robust, Fault-Tolerant Systems](https://www.amazon.com/Designing-Scalability-Erlang-OTP-Fault-Tolerant/dp/1449320732/) - June 2016
+* [Erlang in Anger](https://www.erlang-in-anger.com/) - *FREE* - 2016
