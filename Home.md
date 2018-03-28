@@ -1,3 +1,20 @@
 # Denver Elixir/Erlang Meetup Wiki
 
 This wiki will be used to share information about BEAM languages (Erlang and Elixir) as well as anything about the monthly Denver Meetup.
+## Books
+Here are some introductory to intermediate books:
+* [Programming Erlang](https://pragprog.com/book/jaerlang2/programming-erlang) - August 2013
+* [Learn Functional Programming with Elixir](https://pragprog.com/book/cdc-elixir/learn-functional-programming-with-elixir) - February 2018
+* [Elixir in Action, 2nd Ed](https://www.manning.com/books/elixir-in-action-second-edition) - February 2018
+* [The Little Elixir & OTP Guidebook](https://www.manning.com/books/the-little-elixir-and-otp-guidebook) - September 2016
+* [Programming Phoenix](https://pragprog.com/book/phoenix/programming-phoenix) - April 2016
+* [Programming Phoenix ≥ 1.4](https://pragprog.com/book/phoenix14/programming-phoenix-1-4) - June 2018
+* [Functional Web Development with Elixir, OTP, and Phoenix](https://pragprog.com/book/lhelph/functional-web-development-with-elixir-otp-and-phoenix) - January 2018
+* [Programming Elixir ≥ 1.6](https://pragprog.com/book/elixir16/programming-elixir-1-6) - April 2018
+* [Programming Ecto](https://pragprog.com/book/wmecto/programming-ecto) - June 2018
+* [Erlang and OTP in Action](https://www.manning.com/books/erlang-and-otp-in-action) - November 2010
+
+Here are some more advanced books:
+* [Craft GraphQL APIs in Elixir with Absinthe](https://pragprog.com/book/wwgraphql/craft-graphql-apis-in-elixir-with-absinthe) - March 2018
+* [Metaprogramming Elixir](https://pragprog.com/book/cmelixir/metaprogramming-elixir) - January 2015
+* [Adopting Elixir](https://pragprog.com/book/tvmelixir/adopting-elixir) - March 2018
