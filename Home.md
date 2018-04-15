@@ -25,9 +25,9 @@ Here are some more advanced books:
 * [Erlang in Anger](https://www.erlang-in-anger.com/) - *FREE* - 2016
 
 ## Podcasts
-* [The Elixir Fountain](http://www.elixirfountain.com/)
-* [Functional Geekery](https://www.functionalgeekery.com/)
 * [Elixir Talk](https://soundcloud.com/elixirtalk)
+* [The Elixir Fountain](https://soundcloud.com/elixirfountain/) and [Patreon with show notes](https://www.patreon.com/elixirfountain) - Latest show Jan 2018
+* [Functional Geekery](https://www.functionalgeekery.com/)
 * [Mostly Erlang](https://mostlyerlang.wordpress.com/) - Old, but has some useful interviews
 
 ## Networking
