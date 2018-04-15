@@ -29,3 +29,9 @@ Here are some more advanced books:
 * [Functional Geekery](https://www.functionalgeekery.com/)
 * [Elixir Talk](https://soundcloud.com/elixirtalk)
 * [Mostly Erlang](https://mostlyerlang.wordpress.com/) - Old, but has some useful interviews
+
+## Networking
+* [Erlang/Elixir without EPMD](https://www.erlang-solutions.com/blog/erlang-and-elixir-distribution-without-epmd.html)
+
+## Containers
+* [Distributed Erlang/Elixir with Docker](https://hackernoon.com/running-distributed-erlang-elixir-applications-on-docker-b211d95affbe)
