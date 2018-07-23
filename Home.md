@@ -25,10 +25,11 @@ Here are some more advanced books:
 * [Erlang in Anger](https://www.erlang-in-anger.com/) - *FREE* - 2016
 
 ## Podcasts
-* [Elixir Talk](https://soundcloud.com/elixirtalk)
+* [Elixir Outlaws](https://elixiroutlaws.com/) - Regular Elixir ramblings with Chris Keathley, Amos King and Anna Neyzberg
 * [The Elixir Fountain](https://soundcloud.com/elixirfountain/) and [Patreon with show notes](https://www.patreon.com/elixirfountain) - Latest show Jan 2018
-* [Functional Geekery](https://www.functionalgeekery.com/)
+* [Functional Geekery](https://www.functionalgeekery.com/) - Lots of FP topics
 * [Mostly Erlang](https://mostlyerlang.wordpress.com/) - Old, but has some useful interviews
+* [Elixir Talk](https://soundcloud.com/elixirtalk)
 
 ## Networking
 * [Erlang/Elixir without EPMD](https://www.erlang-solutions.com/blog/erlang-and-elixir-distribution-without-epmd.html)
