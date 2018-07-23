@@ -35,3 +35,6 @@ Here are some more advanced books:
 
 ## Containers
 * [Distributed Erlang/Elixir with Docker](https://hackernoon.com/running-distributed-erlang-elixir-applications-on-docker-b211d95affbe)
+
+## History
+* [A History of Erlang](http://webcem01.cem.itesm.mx:8005/erlang/cd/downloads/hopl_erlang.pdf) - Joe Armstrong's account of the Erlang origin story - June 1997
